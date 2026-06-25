@@ -1,0 +1,209 @@
+/* wish.css */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+
+    background:
+        radial-gradient(circle at top,#ffffff55,transparent 30%),
+        radial-gradient(circle at bottom,#00000015,transparent 40%),
+        linear-gradient(135deg,#ffdbe8,#f5d3df,#eac7d5);
+}
+
+.card{
+    width:760px;
+    max-width:90%;
+    padding:60px 50px;
+    text-align:center;
+
+    background:rgba(255,255,255,.22);
+    backdrop-filter:blur(16px);
+    border-radius:35px;
+
+    box-shadow:0 20px 50px rgba(0,0,0,.12);
+}
+
+h1{
+    font-family: 'Pacifico', cursive;
+    font-size: 72px;
+    font-weight: normal;
+    color: #000;
+    margin-bottom: 10px;
+}
+
+.subtitle{
+    color:#555;
+    font-size:20px;
+    margin-bottom:25px;
+}
+
+.gift{
+    position: relative;
+    width: 160px;
+    height: 160px;
+    margin: 30px auto;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    animation: floatGift 2s ease-in-out infinite;
+}
+
+.gift:hover{
+    transform: scale(1.05);
+}
+
+/* Lid */
+.lid{
+    position: absolute;
+    top: 10px;
+    left: 0;
+    width: 160px;
+    height: 32px;
+    background: #ff3f93;
+    border-radius: 18px;
+    z-index: 3;
+}
+
+/* Main Box */
+.box{
+    position: absolute;
+    top: 35px;
+    left: 12px;
+    width: 136px;
+    height: 110px;
+    background: #ff6ba8;
+    border-radius: 18px;
+}
+
+/* Vertical Ribbon */
+.ribbon-v{
+    position: absolute;
+    top: 25px;
+    left: 67px;
+    width: 26px;
+    height: 120px;
+    background: #fff0b3;
+    z-index: 4;
+}
+
+/* Horizontal Ribbon */
+.ribbon-h{
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 160px;
+    height: 26px;
+    background: #fff0b3;
+    z-index: 4;
+}
+
+@keyframes floatGift{
+    0%,100%{
+        transform: translateY(0);
+    }
+    50%{
+        transform: translateY(-8px);
+    }
+}
+.gift-message{
+    margin-top:30px;
+    font-family:'Poppins', sans-serif;
+    font-size:18px;
+    font-weight:700;
+    color:#222;
+    text-align:center;
+
+    opacity:0;
+    transform:translateY(20px);
+    transition:all .6s ease;
+}
+
+.gift-message.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+/* Lid open animation */
+.lid{
+    transition:transform .6s ease;
+    transform-origin:left center;
+}
+
+.lid.open{
+    transform:translateY(-35px) rotate(-25deg);
+}
+
+/* Hearts & Balloons */
+.floating span {
+    position: absolute;
+    font-size: 80px;
+    animation: floatUp 12s linear infinite;
+    opacity: 0.8;
+}
+
+/* Different positions */
+.floating span:nth-child(1) {
+    left: 5%;
+    animation-duration: 10s;
+}
+
+.floating span:nth-child(2) {
+    left: 15%;
+    animation-duration: 14s;
+}
+
+.floating span:nth-child(3) {
+    left: 30%;
+    animation-duration: 11s;
+}
+
+.floating span:nth-child(4) {
+    left: 50%;
+    animation-duration: 13s;
+}
+
+.floating span:nth-child(5) {
+    left: 65%;
+    animation-duration: 10s;
+}
+
+.floating span:nth-child(6) {
+    left: 80%;
+    animation-duration: 15s;
+}
+
+.floating span:nth-child(7) {
+    left: 90%;
+    animation-duration: 12s;
+}
+
+.floating span:nth-child(8) {
+    left: 40%;
+    animation-duration: 16s;
+}
+
+/* Floating animation */
+@keyframes floatUp {
+    0% {
+        transform: translateY(110vh) rotate(0deg);
+        opacity: 0;
+    }
+
+    20% {
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(-120vh) rotate(360deg);
+        opacity: 0;
+    }
+}

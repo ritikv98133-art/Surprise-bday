@@ -1,0 +1,135 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Poppins,sans-serif;
+}
+
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    background:#efd4de;
+}
+
+.card{
+    width:760px;
+    max-width:90%;
+    padding:60px;
+    text-align:center;
+    border-radius:35px;
+    background:rgba(255,255,255,.25);
+    backdrop-filter:blur(15px);
+}
+
+.cake{
+    position:relative;
+    width:180px;
+    height:170px;
+    margin:auto;
+}
+
+.base{
+    position:absolute;
+    bottom:0;
+    width:180px;
+    height:85px;
+    background:#ff3f93;
+    border-radius:20px;
+}
+
+.cream{
+    position:absolute;
+    bottom:70px;
+    width:180px;
+    height:22px;
+    background:#f8f2f2;
+    border-radius:50px;
+}
+
+.candle{
+    position:absolute;
+    left:82px;
+    bottom:92px;
+    width:16px;
+    height:42px;
+    background:white;
+}
+
+.flame{
+    position:absolute;
+    top:-18px;
+    left:1px;
+    width:14px;
+    height:18px;
+    background:orange;
+    border-radius:50%;
+    box-shadow:0 0 18px orange;
+}
+
+.text{
+    margin-top:30px;
+    font-size:22px;
+}
+
+button{
+    margin-top:25px;
+    padding:15px 40px;
+    border:none;
+    border-radius:40px;
+    background:#ff2d8d;
+    color:white;
+    font-size:20px;
+    cursor:pointer;
+}
+
+.wish{
+    margin-top:25px;
+    font-size:22px;
+    display:none;
+    font-weight:600;
+}
+
+.bg-float{
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: -1;
+}
+
+.bg-float span{
+    position: absolute;
+    bottom: -100px;          /* Screen ke neeche se start */
+    font-size: 50px;
+    animation: rise 12s linear infinite;
+    opacity: 0.8;
+}
+
+/* Different positions & speeds */
+.bg-float span:nth-child(1){ left:5%;  animation-duration:10s; }
+.bg-float span:nth-child(2){ left:15%; animation-duration:14s; }
+.bg-float span:nth-child(3){ left:28%; animation-duration:11s; }
+.bg-float span:nth-child(4){ left:40%; animation-duration:13s; }
+.bg-float span:nth-child(5){ left:55%; animation-duration:9s; }
+.bg-float span:nth-child(6){ left:68%; animation-duration:12s; }
+.bg-float span:nth-child(7){ left:80%; animation-duration:10s; }
+.bg-float span:nth-child(8){ left:92%; animation-duration:15s; }
+
+@keyframes rise{
+    0%{
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+
+    10%{
+        opacity: 1;
+    }
+
+    100%{
+        transform: translateY(-120vh) rotate(20deg);
+        opacity: 0;
+    }
+}
+
